@@ -11,3 +11,13 @@ Welcome to the TPIntro1 wiki!
 
 Selon https://ardalis.com/how-to-embed-youtube-video-in-github-readme-markdown/:
 [![Vidéo de Ardalis](http://img.youtube.com/vi/OkE2VeRM4mE/0.jpg)](https://www.youtube.com/watch?v=OkE2VeRM4mE)
+
+
+Selon https://www.geeksforgeeks.org/how-to-embed-a-video-into-github-readme-md/
+
+[![Watch the video](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/movies/test.m4v)
+
+
+ou aussi 
+
+[![Watch the video](pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/movies/test.m4v)
