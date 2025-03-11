@@ -24,3 +24,5 @@ ou aussi
 
 
 [![Video Title](https://img.youtube.com/vi/kJ_wYN63igs/0.jpg)](https://www.youtube.com/watch?v=kJ_wYN63igs "About unboxing and boxing correctly the e-puck2")
+
+[Vidéo depuis google drive](https://drive.google.com/file/d/1a7s0T6B4IcagIE4oaADu7YprsjMd6wX6/view?usp=sharing "About unboxing and boxing correctly the e-puck2")
