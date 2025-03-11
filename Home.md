@@ -23,4 +23,4 @@ ou aussi
 [![Watch the video](pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/movies/test.m4v)
 
 
-[![Video Title](https://img.youtube.com/vi/kJ_wYN63igs/0.jpg)](https://www.youtube.com/watch?v=kJ_wYN63igs)
+[![Video Title](https://img.youtube.com/vi/kJ_wYN63igs/0.jpg)](https://www.youtube.com/watch?v=kJ_wYN63igs "About unboxing and boxing e-puck2")
