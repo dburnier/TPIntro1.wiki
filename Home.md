@@ -16,16 +16,20 @@ https://www.youtube.com/watch_embed?v=-hsSg_z3EZE
 Image de la vidéo - lien vidéo
 
 2 exemples où la vidéo n'est pas ouverte en plein écran :
+
 [<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/0.jpg" width="50%">](https://youtu.be/-hsSg_z3EZE "0.jpg - https://youtu.be/-hsSg_z3EZE")
 [<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/1.jpg" width="50%">](https://www.youtube.com/watch?v=-hsSg_z3EZE "1.jpg - https://www.youtube.com/watch?v=-hsSg_z3EZE")
 
-3 exemples où la vidéo est ouverte en plein écran :
+2 exemples où la vidéo est ouverte en plein écran :
 
-[<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/2.jpg" width="50%">](https://www.yout-ube.com/watch?v=-hsSg_z3EZE "2.jpg - https://www.yout-ube.com/watch?v=-hsSg_z3EZE")
-[<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/3.jpg" width="50%">](https://www.youtube-nocookie.com/embed/-hsSg_z3EZE "3.jpg - https://www.youtube-nocookie.com/embed/-hsSg_z3EZE")
-[<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/maxresdefault.jpg" width="50%">](https://www.youtube-nocookie.com/embed/-hsSg_z3EZE "maxresdefault.jpg - https://www.youtube-nocookie.com/embed/-hsSg_z3EZE")
+[<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/2.jpg" width="50%">](https://www.yout-ube.com/watch?v=-hsSg_z3EZE "2.jpg - https://www.yout-ube.com/watch?v=-hsSg_z3EZE")[<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/3.jpg" width="50%">](https://www.youtube-nocookie.com/embed/-hsSg_z3EZE "3.jpg - https://www.youtube-nocookie.com/embed/-hsSg_z3EZE")
+
+2 exemples avec les mêmes lien de vidéo que précédemment, s'ouvrant en plein écran, mais avec des images de meilleures qualités :
+
+[<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/maxresdefault.jpg" width="50%">](https://www.yout-ube.com/watch?v=-hsSg_z3EZE "maxresdefault.jpg - https://www.yout-ube.com/watch?v=-hsSg_z3EZE")[<img src="https://i.ytimg.com/vi/-hsSg_z3EZE/hqdefault.jpg.jpg" width="50%">](https://www.youtube-nocookie.com/embed/-hsSg_z3EZE "hqdefault.jpg.jpg - https://www.youtube-nocookie.com/embed/-hsSg_z3EZE")
 
 1 exemple utilisant les fichiers locaux du wiki et qui ne fonctionne pas
+
 [<img src="pictures/boxing_e-puck2.png" width="50%">](movies/e-puck2_box-480p.mov "pictures/boxing_e-puck2.png - movies/e-puck2_box-480p.mov")
 
 [![Now in Android: 55]          // Title
