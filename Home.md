@@ -57,7 +57,22 @@ Cela télécharge la vidéo au lieu de la mettre en plein écran et à nouveau l
 Hélas cela télécharge aussi au lieu d'afficher !!
 
 ### 6. Essai depuis Google Drive
-Video from GoogleDrive:
-[![Video from GoogleDrive](https://drive.google.com/file/d/16_CKQHyI6GeC3Z_STxOzXteuq-Wl2zxA/view?usp=sharing)](https://drive.google.com/file/d/1a7s0T6B4IcagIE4oaADu7YprsjMd6wX6/view?usp=sharing "About unboxing and boxing correctly the e-puck2")
+Il faut récupérer les liens d'uune image et d'une vidéo.
+Pour une image, j'obtiens un lien du genre :
+- https://drive.google.com/file/d/16_CKQHyI6GeC3Z_STxOzXteuq-Wl2zxA/view?usp=drive_link
 
-[Vidéo depuis google drive](https://drive.google.com/file/d/1a7s0T6B4IcagIE4oaADu7YprsjMd6wX6/view?usp=sharing "About unboxing and boxing correctly the e-puck2")
+Selon https://gist.github.com/evansims/f23e2f49e3d4be793038, pour pouvoir afficher cette image dans git, il faut utiliser l'ID **16_CKQHyI6GeC3Z_STxOzXteuq-Wl2zxA** de la manière suivante :
+- <img src="https://lh3.googleusercontent.com/d/16_CKQHyI6GeC3Z_STxOzXteuq-Wl2zxA" width="50%">
+
+Ce qui donnera pour la vidéo incrustée :
+
+[<img src="https://lh3.googleusercontent.com/d/16_CKQHyI6GeC3Z_STxOzXteuq-Wl2zxA" width="50%">](https://drive.google.com/file/d/1a7s0T6B4IcagIE4oaADu7YprsjMd6wX6/view "Everything from Google Drive")
+
+### 7. En conclusion
+Il est donc possible dans un README ou un wiki de GitHub d'incruster une image pointant sur une vidéo, avec un message affiché en passant le curseur sur l'image.
+
+Pour une image et une vidéo stockée aussi bien sur un Google Drive que sur Youtube, il suffit d'utiliser les liens retourné par le partage de ces deux clouds.
+
+Stockées sur un git, cela est aussi possible, sauf que la vidéo ne sera pas affichée mais juste téléchargée, ce qui est moins pratique.
+
+Il faut donc juste voir si c'est plus intéresant de travailler avec Google Drive ou Youtube, tous deux permettant de se passer de compte Google pour les afficher, les liens de partage étant suffisant si le partage est totalement ouvert, sans être obligatoirement publiques.
