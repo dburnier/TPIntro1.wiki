@@ -32,23 +32,27 @@ Image de la vidéo - lien vidéo
 [<img src="pictures/boxing_e-puck2.png" width="50%">](movies/e-puck2_box-480p.mov "pictures/boxing_e-puck2.png - movies/e-puck2_box-480p.mov")
 
 ### 3. Liens d'images différents
-Utilisation de https://img.youtube.com/vi
+Utilisation de https://img.youtube.com/vi au lieu de https://i.ytimg.com/vi
 
 [<img src="https://img.youtube.com/vi/-hsSg_z3EZE/maxresdefault.jpg" width="50%">][<img src="https://img.youtube.com/vi/-hsSg_z3EZE/hqdefault.jpg" width="50%">]
 
-[![Now in Android: 55]          // Title
-(https://i.ytimg.com/vi/Hc79sDi3f0U/maxresdefault.jpg)] // Thumbnail
-(https://www.youtube.com/watch?v=Hc79sDi3f0U "Now in Android: 55")    // 
+### 4. Choix le meilleur
+Selon les divers essis ci-dessus, le mieux est d'utiliser les liens vidéos ouvrant en plein écran et le format d'image **maxresdefault**, soit :
 
-[<img src="https://i.ytimg.com/vi/Hc79sDi3f0U/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=Hc79sDi3f0U "Now in Android: 55")
+[<img src="https://img.youtube.com/vi/-hsSg_z3EZE/maxresdefault.jpg" width="50%">](https://www.yout-ube.com/watch?v=-hsSg_z3EZE "img.youtube.com/vi/maxresdefault.jpg - https://www.yout-ube.com/watch?v=-hsSg_z3EZE")
 
+### 5. Autres variantes
 Selon https://ardalis.com/how-to-embed-youtube-video-in-github-readme-markdown/:
-[![Vidéo de Ardalis](http://img.youtube.com/vi/OkE2VeRM4mE/0.jpg)](https://www.youtube.com/watch?v=OkE2VeRM4mE)
 
+Je ne vois pas l'info **Selon Ardalis** apparaître, donc pas intéressant.
+
+[![Selon Ardalis](http://img.youtube.com/vi/-hsSg_z3EZE/maxresdefault.jpg)](https://www.yout-ube.com/watch?v=-hsSg_z3EZE)
 
 Selon https://www.geeksforgeeks.org/how-to-embed-a-video-into-github-readme-md/
 
-[![Watch the video](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/movies/test.m4v)
+Cela télécharge la vidéo au lieu de la mettre en plein écran et à nouveau l'information **Selon ...** n'apparaît pas. A vérifier si dans un README d'un repo, et non pas un wiki, cela changerait quelque chose
+
+[![Selon Geeks for Geek, mais pour un repo et non pas un wiki](https://raw.githubusercontent.com/dburnier/TPIntro1/test_video/pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1/test_video/movies/e-puck2_box-480p.mp4)
 
 Video from github:
 [![Video from github](pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/movies/test.m4v)
