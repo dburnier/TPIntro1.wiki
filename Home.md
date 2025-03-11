@@ -42,9 +42,7 @@ Selon https://www.geeksforgeeks.org/how-to-embed-a-video-into-github-readme-md/
 
 [![Watch the video](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/movies/test.m4v)
 
-
-
-VidVideo from github:
+Video from github:
 [![Video from github](pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/movies/test.m4v)
 
 Video from Youtube:
