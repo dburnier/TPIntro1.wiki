@@ -54,13 +54,10 @@ Cela télécharge la vidéo au lieu de la mettre en plein écran et à nouveau l
 
 [![Selon Geeks for Geek, mais pour un repo et non pas un wiki](https://raw.githubusercontent.com/dburnier/TPIntro1/test_video/pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1/test_video/movies/e-puck2_box-480p.mp4)
 
-Video from github:
-[![Video from github](pictures/boxing_e-puck2.png)](https://raw.githubusercontent.com/dburnier/TPIntro1.wiki/master/movies/test.m4v)
+Hélas cela télécharge aussi au lieu d'afficher !!
 
-Video from Youtube:
-[![Video from Youtube](https://img.youtube.com/vi/-hsSg_z3EZE/0.jpg)](https://www.youtube.com/watch_embed?v=-hsSg_z3EZE "About unboxing and boxing correctly the e-puck2")
-
+### 6. Essai depuis Google Drive
 Video from GoogleDrive:
-[![Video from GoogleDrive](https://drive.google.com/file/d/1a7s0T6B4IcagIE4oaADu7YprsjMd6wX6/view)](https://drive.google.com/file/d/1a7s0T6B4IcagIE4oaADu7YprsjMd6wX6/view "About unboxing and boxing correctly the e-puck2")
+[![Video from GoogleDrive](https://drive.google.com/file/d/16_CKQHyI6GeC3Z_STxOzXteuq-Wl2zxA/view?usp=sharing)](https://drive.google.com/file/d/1a7s0T6B4IcagIE4oaADu7YprsjMd6wX6/view?usp=sharing "About unboxing and boxing correctly the e-puck2")
 
 [Vidéo depuis google drive](https://drive.google.com/file/d/1a7s0T6B4IcagIE4oaADu7YprsjMd6wX6/view?usp=sharing "About unboxing and boxing correctly the e-puck2")
